@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.product {
+    background: #fff;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 200px;
+    height: 180px;
+    border-radius: 8px;
+}
+
+.buy-btn {
+    background-color: #0078D7;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.buy-btn:hover {
+    background-color: #005fa3;
+}
+
+.message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: green;
+}
